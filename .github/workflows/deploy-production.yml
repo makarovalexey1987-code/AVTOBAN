@@ -1,0 +1,140 @@
+name: Deploy to Production
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version tag to deploy"
+        required: true
+        type: string
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    environment: production-approval
+
+    steps:
+      - name: Approval checkpoint
+        run: echo "Deployment approved"
+
+  deploy:
+    needs: approve
+    runs-on: ubuntu-latest
+    environment: production
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set version
+        id: version
+        run: |
+          if [ "${{ github.event_name }}" == "release" ]; then
+            echo "version=${{ github.event.release.tag_name }}" >> $GITHUB_OUTPUT
+          else
+            echo "version=${{ inputs.version }}" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Deploy to production server
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.PRODUCTION_HOST }}
+          username: ${{ secrets.PRODUCTION_USER }}
+          key: ${{ secrets.PRODUCTION_SSH_KEY }}
+          script: |
+            cd /opt/avto_def
+            
+            export IMAGE_TAG=${{ steps.version.outputs.version }}
+            
+            docker compose pull
+            
+            docker compose exec -T backend python manage.py migrate --noinput
+            
+            docker compose up -d --remove-orphans
+            
+            docker compose exec -T backend python manage.py collectstatic --noinput
+
+  health-check:
+    needs: deploy
+    runs-on: ubuntu-latest
+    environment: production
+
+    steps:
+      - name: Wait for services
+        run: sleep 30
+
+      - name: Health check - API
+        run: |
+          for i in {1..10}; do
+            response=$(curl -s -o /dev/null -w "%{http_code}" ${{ vars.PRODUCTION_URL }}/api/health/)
+            if [ "$response" == "200" ]; then
+              echo "API health check passed"
+              exit 0
+            fi
+            echo "Attempt $i: API returned $response, retrying..."
+            sleep 10
+          done
+          echo "API health check failed"
+          exit 1
+
+      - name: Health check - Frontend Inspector
+        run: |
+          response=$(curl -s -o /dev/null -w "%{http_code}" ${{ vars.PRODUCTION_URL }})
+          if [ "$response" != "200" ]; then
+            echo "Frontend Inspector health check failed: $response"
+            exit 1
+          fi
+          echo "Frontend Inspector health check passed"
+
+      - name: Health check - Frontend Contractor
+        run: |
+          response=$(curl -s -o /dev/null -w "%{http_code}" ${{ vars.PRODUCTION_CONTRACTOR_URL }})
+          if [ "$response" != "200" ]; then
+            echo "Frontend Contractor health check failed: $response"
+            exit 1
+          fi
+          echo "Frontend Contractor health check passed"
+
+  notify:
+    needs: [deploy, health-check]
+    runs-on: ubuntu-latest
+    if: always()
+
+    steps:
+      - name: Notify on success
+        if: ${{ needs.deploy.result == 'success' && needs.health-check.result == 'success' }}
+        uses: appleboy/telegram-action@master
+        with:
+          to: ${{ secrets.TELEGRAM_CHAT_ID }}
+          token: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          message: |
+            Production deployment successful
+            
+            Repository: ${{ github.repository }}
+            Version: ${{ github.event.release.tag_name || inputs.version }}
+            
+            All health checks passed
+
+      - name: Notify on failure
+        if: ${{ needs.deploy.result == 'failure' || needs.health-check.result == 'failure' }}
+        uses: appleboy/telegram-action@master
+        with:
+          to: ${{ secrets.TELEGRAM_CHAT_ID }}
+          token: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          message: |
+            Production deployment FAILED
+            
+            Repository: ${{ github.repository }}
+            Version: ${{ github.event.release.tag_name || inputs.version }}
+            
+            Deploy: ${{ needs.deploy.result }}
+            Health Check: ${{ needs.health-check.result }}
+            
+            IMMEDIATE ACTION REQUIRED
+            
+            Check: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

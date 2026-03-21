@@ -1,0 +1,10 @@
+export { DashboardGrid } from './DashboardGrid';
+export { DashboardTabs } from './DashboardTabs';
+export { MyTasksWidget } from './MyTasksWidget';
+export { AwaitingActionWidget } from './AwaitingActionWidget';
+export { InProgressWidget } from './InProgressWidget';
+export { InspectionInvitesWidget } from './InspectionInvitesWidget';
+export { NotificationsWidget } from './NotificationsWidget';
+export { MyObjectsWidget } from './MyObjectsWidget';
+export { WarrantyObligationsWidget } from './WarrantyObligationsWidget';
+export { WarrantyCasesWidget } from './WarrantyCasesWidget';

@@ -1,0 +1,138 @@
+name: E2E Tests
+
+on:
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Create env file
+        run: |
+          cp .env.example .env.test
+          echo "SECRET_KEY=test-secret-key-for-e2e" >> .env.test
+          echo "DEBUG=False" >> .env.test
+          echo "ALLOWED_HOSTS=localhost,127.0.0.1" >> .env.test
+
+      - name: Start services
+        run: |
+          docker compose -f docker/docker-compose.yml -f docker/docker-compose.test.yml --env-file .env.test up -d --build
+        env:
+          COMPOSE_PROJECT_NAME: avto_def_e2e
+
+      - name: Wait for services
+        run: |
+          echo "Waiting for backend..."
+          for i in {1..60}; do
+            if curl -s http://localhost:8000/api/health/ > /dev/null 2>&1; then
+              echo "Backend is ready"
+              break
+            fi
+            echo "Attempt $i: Backend not ready, waiting..."
+            sleep 5
+          done
+          
+          echo "Waiting for frontend-inspector..."
+          for i in {1..30}; do
+            if curl -s http://localhost:3000 > /dev/null 2>&1; then
+              echo "Frontend Inspector is ready"
+              break
+            fi
+            echo "Attempt $i: Frontend Inspector not ready, waiting..."
+            sleep 5
+          done
+          
+          echo "Waiting for frontend-contractor..."
+          for i in {1..30}; do
+            if curl -s http://localhost:3001 > /dev/null 2>&1; then
+              echo "Frontend Contractor is ready"
+              break
+            fi
+            echo "Attempt $i: Frontend Contractor not ready, waiting..."
+            sleep 5
+          done
+          
+          echo "Waiting for frontend-admin..."
+          for i in {1..30}; do
+            if curl -s http://localhost:3002 > /dev/null 2>&1; then
+              echo "Frontend Admin is ready"
+              break
+            fi
+            echo "Attempt $i: Frontend Admin not ready, waiting..."
+            sleep 5
+          done
+
+      - name: Run migrations and seed data
+        run: |
+          docker compose -f docker/docker-compose.yml -f docker/docker-compose.test.yml exec -T backend python manage.py migrate --noinput
+          docker compose -f docker/docker-compose.yml -f docker/docker-compose.test.yml run --rm --no-deps backend python manage.py load_mock_data --clear
+        env:
+          COMPOSE_PROJECT_NAME: avto_def_e2e
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Playwright
+        run: |
+          cd e2e
+          npm ci
+          npx playwright install --with-deps
+
+      - name: Run Playwright tests
+        run: |
+          cd e2e
+          npx playwright test
+        env:
+          BASE_URL: http://localhost:3000
+          CONTRACTOR_URL: http://localhost:3001
+          ADMIN_URL: http://localhost:3002
+          API_URL: http://localhost:8000
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: e2e/playwright-report
+          retention-days: 14
+
+      - name: Upload screenshots
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-screenshots
+          path: e2e/test-results
+          retention-days: 14
+
+      - name: Upload trace
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-trace
+          path: e2e/test-results/**/*.zip
+          retention-days: 14
+
+      - name: Stop services
+        if: always()
+        run: |
+          docker compose -f docker/docker-compose.yml -f docker/docker-compose.test.yml down -v
+        env:
+          COMPOSE_PROJECT_NAME: avto_def_e2e
+
+      - name: Show logs on failure
+        if: failure()
+        run: |
+          docker compose -f docker/docker-compose.yml -f docker/docker-compose.test.yml logs
+        env:
+          COMPOSE_PROJECT_NAME: avto_def_e2e

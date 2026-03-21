@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Акт осмотра {{ act.inspection_code }}</title>
+</head>
+<body>
+    <div class="header">
+        <h1>АКТ ОСМОТРА</h1>
+        <p class="act-number">{{ act.inspection_code }}</p>
+        <p class="act-date">от {{ act.inspection_date|date:"d.m.Y" }}</p>
+    </div>
+
+    <div class="section">
+        <p class="section-title">1. Объект осмотра</p>
+        <table>
+            <tr>
+                <th width="30%">Наименование объекта</th>
+                <td>{{ act.object_name }}</td>
+            </tr>
+            <tr>
+                <th>Адрес</th>
+                <td>{{ act.object_address }}</td>
+            </tr>
+            <tr>
+                <th>Тема осмотра</th>
+                <td>{{ act.title }}</td>
+            </tr>
+            <tr>
+                <th>Тип осмотра</th>
+                <td>{{ act.inspection_type|default:"Плановый" }}</td>
+            </tr>
+            {% if act.location %}
+            <tr>
+                <th>Место на объекте</th>
+                <td>{{ act.location }}</td>
+            </tr>
+            {% endif %}
+            {% if act.road_name %}
+            <tr>
+                <th>Дорожная привязка</th>
+                <td>
+                    {{ act.road_name }}
+                    {% if act.road_km != '' %}, км {{ act.road_km }}{% endif %}
+                    {% if act.road_picket != '' %}, пикет {{ act.road_picket }}{% endif %}
+                    {% if act.road_direction %}, направление {{ act.road_direction }}{% endif %}
+                </td>
+            </tr>
+            {% endif %}
+        </table>
+    </div>
+
+    {% if act.description %}
+    <div class="section">
+        <p class="section-title">2. Описание</p>
+        <p>{{ act.description }}</p>
+    </div>
+    {% endif %}
+
+    <div class="section">
+        <p class="section-title">3. Участники осмотра</p>
+        <table>
+            <thead>
+                <tr>
+                    <th width="10%">N</th>
+                    <th width="50%">ФИО / Организация</th>
+                    <th width="25%">Роль</th>
+                    <th width="15%">Присутствие</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for participant in act.participants %}
+                <tr>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ participant.name }}</td>
+                    <td>{{ participant.role }}</td>
+                    <td>
+                        {% if participant.attended == True %}
+                        Присутствовал
+                        {% elif participant.attended == False %}
+                        Отсутствовал
+                        {% else %}
+                        -
+                        {% endif %}
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="4">Участники не указаны</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    {% if act.defects %}
+    <div class="section">
+        <p class="section-title">4. Выявленные дефекты</p>
+        <table>
+            <thead>
+                <tr>
+                    <th width="10%">N</th>
+                    <th width="15%">Код</th>
+                    <th width="35%">Описание</th>
+                    <th width="20%">Статус до</th>
+                    <th width="20%">Статус после</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for defect in act.defects %}
+                <tr>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ defect.code }}</td>
+                    <td>{{ defect.title }}</td>
+                    <td>{{ defect.status_before|default:"-" }}</td>
+                    <td>{{ defect.status_after|default:"-" }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+
+    {% if act.result_summary %}
+    <div class="section">
+        <p class="section-title">5. Итоги осмотра</p>
+        <p>{{ act.result_summary }}</p>
+    </div>
+    {% endif %}
+
+    <div class="signatures">
+        <p class="section-title">Подписи участников:</p>
+        
+        <div class="signature-row">
+            <div class="signature-block">
+                <p class="signature-title">Организатор осмотра:</p>
+                <div class="signature-line"></div>
+                <p class="signature-hint">(подпись, ФИО)</p>
+            </div>
+            <div class="signature-block">
+                <p class="signature-title">Представитель подрядчика:</p>
+                <div class="signature-line"></div>
+                <p class="signature-hint">(подпись, ФИО)</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Акт составил: {{ act.created_by }}</p>
+        <p>Дата формирования документа: {% now "d.m.Y H:i" %}</p>
+    </div>
+</body>
+</html>

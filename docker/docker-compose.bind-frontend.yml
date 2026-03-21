@@ -1,0 +1,26 @@
+# Опционально: bind-mount исходников SPA для hot reload внутри контейнера.
+# Не использовать с проектом в OneDrive / медленном сетевом диске — см. DEV_STAND_TOPOLOGY (ENOMEM / scandir).
+#
+# Пример:
+#   docker compose -f docker/docker-compose.yml -f docker/docker-compose.bind-frontend.yml up -d frontend-inspector
+#
+services:
+  frontend-inspector:
+    volumes:
+      - ../frontend-inspector:/app
+      - frontend_inspector_node_modules:/app/node_modules
+
+  frontend-contractor:
+    volumes:
+      - ../frontend-contractor:/app
+      - frontend_contractor_node_modules:/app/node_modules
+
+  frontend-admin:
+    volumes:
+      - ../frontend-admin:/app
+      - frontend_admin_node_modules:/app/node_modules
+
+volumes:
+  frontend_inspector_node_modules:
+  frontend_contractor_node_modules:
+  frontend_admin_node_modules:

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Руководство пользователя — работа инспектора</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #555;
+      --border: #ddd;
+      --bg: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 1.5rem 1.25rem 3rem;
+      font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .wrap {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header.doc-header {
+      margin-bottom: 2rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+    header.doc-header h1 {
+      margin: 0 0 0.75rem;
+      font-size: 1.65rem;
+      font-weight: 700;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .meta p { margin: 0.35rem 0; }
+    nav.toc {
+      margin-bottom: 2.5rem;
+      padding: 1rem 1.25rem;
+      background: #f6f8fa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    nav.toc h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.05rem;
+    }
+    nav.toc ul {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+    nav.toc li { margin: 0.35rem 0; }
+    main article {
+      margin-bottom: 3rem;
+    }
+    main article h2 {
+      margin: 0 0 1rem;
+      font-size: 1.35rem;
+      padding-top: 0.5rem;
+    }
+    main article h3 {
+      margin: 1.5rem 0 0.5rem;
+      font-size: 1.1rem;
+    }
+    main article p, main article ul { margin: 0.65rem 0; }
+    main article ul { padding-left: 1.25rem; }
+    figure.screenshot {
+      margin: 1.25rem 0;
+      padding: 1rem;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      background: #fafafa;
+      text-align: center;
+    }
+    figure.screenshot img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+    figure.screenshot figcaption {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+    .diagram {
+      margin: 1.5rem 0;
+      overflow-x: auto;
+    }
+    @media print {
+      body { padding: 0; font-size: 11pt; color: #000; background: #fff; }
+      nav.toc { break-inside: avoid; background: #fff; border: 1px solid #ccc; }
+      a { color: #000; text-decoration: none; }
+      figure.screenshot { border-style: solid; }
+      .diagram { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="doc-header">
+      <h1>Руководство пользователя: объекты, дефекты и осмотры</h1>
+      <div class="meta">
+        <p><strong>Для кого:</strong> инспекторы и специалисты, которые ведут учёт объектов, фиксируют дефекты и организуют осмотры.</p>
+        <p><strong>Версия документа:</strong> <em>— укажите версию —</em></p>
+        <p><strong>Дата:</strong> <em>— укажите дату —</em></p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Оглавление">
+      <h2>Оглавление</h2>
+      <ul>
+        <li><a href="#scenario-object">Как завести объект</a></li>
+        <li><a href="#scenario-defect">Как оформить дефект и проверить устранение</a></li>
+        <li><a href="#scenario-inspection">Как запланировать и провести осмотр</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <article id="scenario-object">
+        <h2>Как завести объект</h2>
+        <p>
+          Откройте раздел <strong>Объекты</strong> и нажмите <strong>Создать объект</strong>. Заполните основные сведения:
+          <strong>Название</strong>, <strong>Код</strong>, <strong>Тип объекта</strong>, <strong>Адрес / дорожная адресация</strong>
+          и при необходимости <strong>Описание</strong>. При необходимости укажите сроки в блоке <strong>Гарантийные сроки</strong>:
+          <strong>Начало гарантии</strong> и <strong>Окончание гарантии</strong>.
+        </p>
+        <p>
+          Нажмите <strong>Создать объект</strong>, чтобы сохранить запись. Если нужно выйти без сохранения — <strong>Отмена</strong>.
+          После сохранения откроется карточка объекта с полной информацией.
+        </p>
+        <figure class="screenshot">
+          <img
+            src="guide-assets/object-create-form.png"
+            alt="Форма «Создание объекта»: основная информация и гарантийные сроки"
+            loading="lazy"
+          />
+          <figcaption>Экран создания объекта: блоки «Основная информация» и «Гарантийные сроки», кнопки «Отмена» и «Создать объект».</figcaption>
+        </figure>
+        <div class="diagram">
+          <pre class="mermaid">
+flowchart LR
+  A["Раздел Объекты"] --> B["Создать объект"]
+  B --> C["Заполнение формы"]
+  C -->|"Сохранить"| D["Карточка объекта"]
+          </pre>
+        </div>
+      </article>
+
+      <article id="scenario-defect">
+        <h2>Как оформить дефект и проверить устранение</h2>
+        <p>
+          Откройте раздел <strong>Дефекты</strong> и начните создание новой записи. Система проведёт вас по шагам:
+          <strong>Объект</strong>, <strong>Категория</strong>, <strong>Описание</strong>, <strong>Медиа</strong>, <strong>Проверка</strong>.
+        </p>
+        <p>
+          На первом шаге выберите объект (удобно воспользоваться поиском), укажите <strong>Местоположение / дорожная адресация</strong>
+          и при необходимости назначьте <strong>Подрядчика</strong> или оставьте назначение на более поздний этап. Если вы пришли
+          в форму из карточки объекта, нужный объект может быть уже подставлен.
+        </p>
+        <p>
+          На шаге проверки убедитесь, что все данные верны, и завершите создание. Откроется <strong>карточка дефекта</strong> с вкладками
+          <strong>Информация</strong>, <strong>Медиа</strong> и <strong>История</strong>. При необходимости воспользуйтесь
+          <strong>Копировать</strong> или <strong>Редактировать</strong> в верхней части экрана.
+        </p>
+        <p>
+          Когда подрядчик сообщает об устранении дефекта, на карточке появляется блок <strong>Требуется проверка</strong>:
+          можно <strong>Подтвердить закрытие</strong>, если результат устраивает, или <strong>Отклонить</strong> с указанием причины,
+          если нужна доработка.
+        </p>
+        <figure class="screenshot">
+          <img
+            src="guide-assets/defects-list.png"
+            alt="Раздел Дефекты: фильтры, карточки и кнопка создать дефект"
+            loading="lazy"
+          />
+          <figcaption>Раздел «Дефекты»: фильтры по статусу и отбору, список карточек дефектов, кнопка «Создать дефект» для запуска пошагового оформления.</figcaption>
+        </figure>
+        <div class="diagram">
+          <pre class="mermaid">
+flowchart LR
+  N["Новый дефект"] --> S1["Объект"]
+  S1 --> S2["Категория"]
+  S2 --> S3["Описание"]
+  S3 --> S4["Медиа"]
+  S4 --> S5["Проверка данных"]
+  S5 -->|"Сохранить"| Card["Карточка дефекта"]
+          </pre>
+        </div>
+      </article>
+
+      <article id="scenario-inspection">
+        <h2>Как запланировать и провести осмотр</h2>
+        <p>
+          В разделе <strong>Осмотры</strong> создайте новую запись. Укажите <strong>Объект</strong>, выберите <strong>Тип осмотра</strong>
+          (плановый, гарантийный или контрольный), задайте <strong>Название</strong>, при необходимости <strong>Описание</strong>,
+          <strong>Дату</strong> и <strong>Время</strong>, а также <strong>Место проведения</strong> — ориентируйтесь на подсказку по формату
+          (например, километр и пикет на дороге). Сохраните осмотр кнопкой <strong>Создать</strong> или откажитесь через <strong>Отмена</strong>.
+        </p>
+        <p>
+          На странице осмотра виден <strong>ход выполнения</strong>: запланирован → в работе → завершён. Пока осмотр не завершён и не отменён,
+          доступны действия: <strong>Начать осмотр</strong> (когда всё готово к выезду или работе на месте),
+          <strong>Завершить осмотр</strong> — после этого в окне завершения опишите <strong>Результат осмотра</strong> и подтвердите;
+          при необходимости откорректируйте данные через <strong>Редактировать</strong>. <strong>Отменить осмотр</strong> доступно, если осмотр
+          нужно закрыть без итогов: укажите <strong>Причину отмены</strong> в соответствующем окне.
+        </p>
+        <p>
+          Вкладки: <strong>Обзор</strong> (основные сведения, сроки, участники, ход событий), <strong>Дефекты</strong> (связь с дефектами объекта),
+          <strong>Медиа</strong> (фото и иные материалы), <strong>Акт</strong> — после <strong>завершённого</strong> осмотра здесь можно сформировать и сохранить акт.
+        </p>
+        <p>
+          На вкладке <strong>Обзор</strong> в блоке <strong>Участники</strong> отображается список приглашённых;
+          при необходимости добавьте участника через кнопку приглашения и заполните данные в открывшемся окне.
+        </p>
+        <figure class="screenshot">
+          <img
+            src="guide-assets/inspections-list.png"
+            alt="Раздел Осмотры: таблица осмотров и кнопка создать осмотр"
+            loading="lazy"
+          />
+          <figcaption>Раздел «Осмотры»: отбор по статусу и датам, таблица запланированных и прошедших осмотров, кнопка «Создать осмотр».</figcaption>
+        </figure>
+        <p class="meta" style="margin-top:0.75rem;font-size:0.9rem">
+          Схема ниже показывает только действия с кнопками <strong>Начать</strong>, <strong>Завершить</strong> и <strong>Отменить</strong>.
+          Промежуточные этапы подготовки (например, приглашение участников) на ней не отражены.
+        </p>
+        <div class="diagram">
+          <pre class="mermaid">
+flowchart TB
+  Pre["До начала осмотра<br/>(запланирован, согласования)"]
+  IP["Осмотр в работе"]
+  CMP["Завершён"]
+  CAN["Отменён"]
+
+  Pre -->|"Начать осмотр"| IP
+  Pre -->|"Отменить осмотр"| CAN
+  IP -->|"Завершить осмотр"| CMP
+  IP -->|"Отменить осмотр"| CAN
+          </pre>
+        </div>
+      </article>
+    </main>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof mermaid === 'undefined') return;
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'neutral',
+        securityLevel: 'strict',
+        flowchart: { htmlLabels: true },
+      });
+      mermaid.run({ querySelector: '.mermaid' }).catch(function () {});
+    });
+  </script>
+</body>
+</html>

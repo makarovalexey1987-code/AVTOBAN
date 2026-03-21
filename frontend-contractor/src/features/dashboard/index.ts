@@ -1,0 +1,10 @@
+export { DashboardPage } from './pages/DashboardPage';
+export { DashboardGrid } from './components/DashboardGrid';
+export { DashboardTabs } from './components/DashboardTabs';
+export { MyTasksWidget } from './components/MyTasksWidget';
+export { AwaitingActionWidget } from './components/AwaitingActionWidget';
+export { InProgressWidget } from './components/InProgressWidget';
+export { InspectionInvitesWidget } from './components/InspectionInvitesWidget';
+export { NotificationsWidget } from './components/NotificationsWidget';
+export { useDashboardData } from './hooks/useDashboardData';
+export { useTasksCount } from './hooks/useTasksCount';

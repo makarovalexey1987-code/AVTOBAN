@@ -1,0 +1,345 @@
+﻿docker : time="2026-03-15T14:33:37+03:00" level=warning msg="C:\\Users\\makar\\OneDrive\\Desktop\\project\\AVTO_DEF\\do
+cker\\docker-compose.dev.yml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potent
+ial confusion"
+C:\Users\makar\AppData\Local\Temp\ps-script-5a5d9ff0-7daa-4369-b5c7-cb2a09fdefdd.ps1:83 знак:56
++ ... \AVTO_DEF"; docker compose -f docker/docker-compose.yml -f docker/doc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-03-1...tial confusion":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+/usr/local/lib/python3.11/site-packages/pytest_asyncio/plugin.py:208: PytestDeprecationWarning: The configuration optio
+n "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asy
+ncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explic
+itly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module",
+ "package", "session"
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.11.15, pytest-8.3.4, pluggy-1.6.0
+django: version: 5.1.4, settings: config.settings.dev (from ini)
+rootdir: /app
+configfile: pytest.ini
+testpaths: tests, apps
+plugins: django-4.9.0, asyncio-0.24.0, cov-6.0.0, Faker-33.0.0, anyio-4.12.1
+asyncio: mode=Mode.STRICT, default_loop_scope=None
+collected 312 items
+
+tests/test_adminpanel.py EE.............................                 [  9%]
+tests/test_analytics.py .......................                          [ 17%]
+tests/test_contractor.py ....                                            [ 18%]
+tests/test_defects.py .................................................. [ 34%]
+............                                                             [ 38%]
+tests/test_disputes.py ..........................                        [ 46%]
+tests/test_health.py .                                                   [ 47%]
+tests/test_inspections.py .....................................          [ 58%]
+tests/test_notifications.py .......................                      [ 66%]
+tests/test_objects.py .................................................. [ 82%]
+.                                                                        [ 82%]
+tests/test_reports.py ........................                           [ 90%]
+tests/test_users.py ..............................                       [100%]
+
+==================================== ERRORS ====================================
+______ ERROR at setup of TestAdminPanelAccess.test_audit_logs_admin_only _______
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.DuplicateDatabase: database "test_avto_def_dev" already exists
+
+The above exception was the direct cause of the following exception:
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:204: in _create_test_db
+    self._execute_create_test_db(cursor, test_db_params, keepdb)
+/usr/local/lib/python3.11/site-packages/django/db/backends/postgresql/creation.py:46: in _execute_create_test_db
+    super()._execute_create_test_db(cursor, parameters, keepdb)
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:190: in _execute_create_test_db
+    cursor.execute("CREATE DATABASE %(dbname)s %(suffix)s" % parameters)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:79: in execute
+    return self._execute_with_wrappers(
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+/usr/local/lib/python3.11/site-packages/django/db/utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.ProgrammingError: database "test_avto_def_dev" already exists
+
+During handling of the above exception, another exception occurred:
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.ObjectInUse: database "test_avto_def_dev" is being accessed by other users
+E   DETAIL:  There is 1 other session using the database.
+
+The above exception was the direct cause of the following exception:
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:228: in _create_test_db
+    cursor.execute("DROP DATABASE %(dbname)s" % test_db_params)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:79: in execute
+    return self._execute_with_wrappers(
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+/usr/local/lib/python3.11/site-packages/django/db/utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.OperationalError: database "test_avto_def_dev" is being accessed by other users
+E   DETAIL:  There is 1 other session using the database.
+
+During handling of the above exception, another exception occurred:
+/usr/local/lib/python3.11/site-packages/pytest_django/fixtures.py:144: in django_db_setup
+    db_cfg = setup_databases(
+/usr/local/lib/python3.11/site-packages/django/test/utils.py:206: in setup_databases
+    connection.creation.create_test_db(
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:62: in create_test_db
+    self._create_test_db(verbosity, autoclobber, keepdb)
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:232: in _create_test_db
+    sys.exit(2)
+E   SystemExit: 2
+---------------------------- Captured stderr setup -----------------------------
+Got an error creating the test database: database "test_avto_def_dev" already exists
+Got an error recreating the test database: database "test_avto_def_dev" is being accessed by other users
+DETAIL:  There is 1 other session using the database.
+_ ERROR at setup of TestAdminPanelAccess.test_audit_logs_forbidden_for_inspector _
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.DuplicateDatabase: database "test_avto_def_dev" already exists
+
+The above exception was the direct cause of the following exception:
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:204: in _create_test_db
+    self._execute_create_test_db(cursor, test_db_params, keepdb)
+/usr/local/lib/python3.11/site-packages/django/db/backends/postgresql/creation.py:46: in _execute_create_test_db
+    super()._execute_create_test_db(cursor, parameters, keepdb)
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:190: in _execute_create_test_db
+    cursor.execute("CREATE DATABASE %(dbname)s %(suffix)s" % parameters)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:79: in execute
+    return self._execute_with_wrappers(
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+/usr/local/lib/python3.11/site-packages/django/db/utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.ProgrammingError: database "test_avto_def_dev" already exists
+
+During handling of the above exception, another exception occurred:
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.ObjectInUse: database "test_avto_def_dev" is being accessed by other users
+E   DETAIL:  There is 1 other session using the database.
+
+The above exception was the direct cause of the following exception:
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:228: in _create_test_db
+    cursor.execute("DROP DATABASE %(dbname)s" % test_db_params)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:79: in execute
+    return self._execute_with_wrappers(
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+/usr/local/lib/python3.11/site-packages/django/db/utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+/usr/local/lib/python3.11/site-packages/django/db/backends/utils.py:103: in _execute
+    return self.cursor.execute(sql)
+/usr/local/lib/python3.11/site-packages/psycopg/cursor.py:97: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.OperationalError: database "test_avto_def_dev" is being accessed by other users
+E   DETAIL:  There is 1 other session using the database.
+
+During handling of the above exception, another exception occurred:
+/usr/local/lib/python3.11/site-packages/pytest_django/fixtures.py:144: in django_db_setup
+    db_cfg = setup_databases(
+/usr/local/lib/python3.11/site-packages/django/test/utils.py:206: in setup_databases
+    connection.creation.create_test_db(
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:62: in create_test_db
+    self._create_test_db(verbosity, autoclobber, keepdb)
+/usr/local/lib/python3.11/site-packages/django/db/backends/base/creation.py:232: in _create_test_db
+    sys.exit(2)
+E   SystemExit: 2
+---------------------------- Captured stderr setup -----------------------------
+Got an error creating the test database: database "test_avto_def_dev" already exists
+Got an error recreating the test database: database "test_avto_def_dev" is being accessed by other users
+DETAIL:  There is 1 other session using the database.
+=============================== warnings summary ===============================
+tests/test_adminpanel.py::TestRoles::test_list_roles_admin
+  /usr/local/lib/python3.11/site-packages/rest_framework/pagination.py:207: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.users.models.Role'> QuerySet.
+    paginator = self.django_paginator_class(queryset, page_size)
+
+tests/test_defects.py::TestDefectReferenceEndpoints::test_transitions_list_200
+  /usr/local/lib/python3.11/site-packages/rest_framework/pagination.py:207: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.defects.models.StatusTransition'> QuerySet.
+    paginator = self.django_paginator_class(queryset, page_size)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+
+---------- coverage: platform linux, python 3.11.15-final-0 ----------
+Name                                                                            Stmts   Miss  Cover
+---------------------------------------------------------------------------------------------------
+apps/__init__.py                                                                    0      0   100%
+apps/adminpanel/__init__.py                                                         1      0   100%
+apps/adminpanel/admin.py                                                           45      3    93%
+apps/adminpanel/apps.py                                                             5      0   100%
+apps/adminpanel/import_export/__init__.py                                           4      0   100%
+apps/adminpanel/import_export/exporters.py                                        145     98    32%
+apps/adminpanel/import_export/importers.py                                        177    112    37%
+apps/adminpanel/import_export/validators.py                                       155    135    13%
+apps/adminpanel/migrations/0001_add_delivery_payment_page_type.py                   8      0   100%
+apps/adminpanel/migrations/__init__.py                                              0      0   100%
+apps/adminpanel/models.py                                                         179     21    88%
+apps/adminpanel/serializers.py                                                    193     57    70%
+apps/adminpanel/services.py                                                       200     81    60%
+apps/adminpanel/urls.py                                                            12      0   100%
+apps/adminpanel/views.py                                                          295    112    62%
+apps/analytics/__init__.py                                                          1      0   100%
+apps/analytics/admin.py                                                            22      0   100%
+apps/analytics/apps.py                                                              5      0   100%
+apps/analytics/cache.py                                                            46     15    67%
+apps/analytics/management/__init__.py                                               0      0   100%
+apps/analytics/management/commands/__init__.py                                      0      0   100%
+apps/analytics/management/commands/clear_analytics_cache.py                        10     10     0%
+apps/analytics/migrations/0001_add_delivery_payment_page_type.py                    8      0   100%
+apps/analytics/migrations/__init__.py                                               0      0   100%
+apps/analytics/models.py                                                           55      3    95%
+apps/analytics/serializers.py                                                     108      0   100%
+apps/analytics/services.py                                                        242     50    79%
+apps/analytics/urls.py                                                              8      0   100%
+apps/analytics/views.py                                                           118      1    99%
+apps/contractor/__init__.py                                                         0      0   100%
+apps/contractor/apps.py                                                             5      0   100%
+apps/contractor/serializers.py                                                     35      3    91%
+apps/contractor/services.py                                                        25      1    96%
+apps/contractor/urls.py                                                             6      0   100%
+apps/contractor/views.py                                                           22      0   100%
+apps/core/__init__.py                                                               1      0   100%
+apps/core/apps.py                                                                   7      0   100%
+apps/core/exceptions.py                                                            35      0   100%
+apps/core/management/__init__.py                                                    0      0   100%
+apps/core/management/commands/__init__.py                                           0      0   100%
+apps/core/management/commands/generate_mock_data.py                               241    241     0%
+apps/core/management/commands/load_mock_data.py                                    17     17     0%
+apps/core/management/commands/seed_reference_data.py                              139    139     0%
+apps/core/middleware.py                                                            60     14    77%
+apps/core/models.py                                                                24      5    79%
+apps/core/pagination.py                                                            15      1    93%
+apps/core/permissions.py                                                           25     25     0%
+apps/core/serializers.py                                                            9      9     0%
+apps/core/signals.py                                                              124     17    86%
+apps/core/utils.py                                                                 31     31     0%
+apps/core/views.py                                                                 16     16     0%
+apps/defects/__init__.py                                                            1      0   100%
+apps/defects/admin.py                                                              64      0   100%
+apps/defects/apps.py                                                                5      0   100%
+apps/defects/filters.py                                                            99     34    66%
+apps/defects/management/__init__.py                                                 0      0   100%
+apps/defects/management/commands/__init__.py                                        0      0   100%
+apps/defects/management/commands/setup_defect_statuses.py                          40     40     0%
+apps/defects/migrations/0001_initial.py                                             8      0   100%
+apps/defects/migrations/__init__.py                                                 0      0   100%
+apps/defects/models.py                                                            202     15    93%
+apps/defects/repositories.py                                                      170     54    68%
+apps/defects/serializers.py                                                       229     22    90%
+apps/defects/services.py                                                          213     39    82%
+apps/defects/urls.py                                                               12      0   100%
+apps/defects/views.py                                                             356     48    87%
+apps/disputes/__init__.py                                                           0      0   100%
+apps/disputes/admin.py                                                             60      3    95%
+apps/disputes/apps.py                                                               5      0   100%
+apps/disputes/filters.py                                                           21      3    86%
+apps/disputes/migrations/0001_initial.py                                            8      0   100%
+apps/disputes/migrations/__init__.py                                                0      0   100%
+apps/disputes/models.py                                                           149     26    83%
+apps/disputes/repositories.py                                                      67     38    43%
+apps/disputes/serializers.py                                                      111     12    89%
+apps/disputes/services.py                                                          84     20    76%
+apps/disputes/urls.py                                                               8      0   100%
+apps/disputes/views.py                                                            190     42    78%
+apps/inspections/__init__.py                                                        0      0   100%
+apps/inspections/admin.py                                                          55      0   100%
+apps/inspections/apps.py                                                            5      0   100%
+apps/inspections/filters.py                                                        28      6    79%
+apps/inspections/migrations/0001_initial.py                                         8      0   100%
+apps/inspections/migrations/__init__.py                                             0      0   100%
+apps/inspections/models.py                                                        149     16    89%
+apps/inspections/repositories.py                                                   87     33    62%
+apps/inspections/serializers.py                                                   161     13    92%
+apps/inspections/services.py                                                      122     10    92%
+apps/inspections/urls.py                                                            7      0   100%
+apps/inspections/views.py                                                         203     14    93%
+apps/notifications/__init__.py                                                      1      0   100%
+apps/notifications/admin.py                                                        76      5    93%
+apps/notifications/apps.py                                                          7      0   100%
+apps/notifications/filters.py                                                      61      6    90%
+apps/notifications/migrations/0001_initial.py                                       7      0   100%
+apps/notifications/migrations/__init__.py                                           0      0   100%
+apps/notifications/models.py                                                      169     10    94%
+apps/notifications/repositories.py                                                192     60    69%
+apps/notifications/serializers.py                                                 146     13    91%
+apps/notifications/services.py                                                    290    165    43%
+apps/notifications/tasks.py                                                       148    148     0%
+apps/notifications/urls.py                                                         13      0   100%
+apps/notifications/views.py                                                       176     23    87%
+apps/objects/__init__.py                                                            1      0   100%
+apps/objects/admin.py                                                              43      2    95%
+apps/objects/apps.py                                                                5      0   100%
+apps/objects/filters.py                                                            38      7    82%
+apps/objects/migrations/0001_initial.py                                             7      0   100%
+apps/objects/migrations/0002_add_object_status_and_draft_fields.py                 10      1    90%
+apps/objects/migrations/0003_alter_object_object_type_and_more.py                   6      0   100%
+apps/objects/migrations/__init__.py                                                 0      0   100%
+apps/objects/models.py                                                            102      5    95%
+apps/objects/repositories.py                                                       82     33    60%
+apps/objects/serializers.py                                                       135     20    85%
+apps/objects/services.py                                                           94     16    83%
+apps/objects/urls.py                                                                8      0   100%
+apps/objects/views.py                                                             181     35    81%
+apps/reports/__init__.py                                                            1      0   100%
+apps/reports/admin.py                                                              36      0   100%
+apps/reports/apps.py                                                                5      0   100%
+apps/reports/generators/__init__.py                                                 5      0   100%
+apps/reports/generators/base.py                                                    46     13    72%
+apps/reports/generators/csv.py                                                     31      1    97%
+apps/reports/generators/pdf.py                                                     37     11    70%
+apps/reports/generators/xlsx.py                                                    59     44    25%
+apps/reports/migrations/0001_add_delivery_payment_page_type.py                      8      0   100%
+apps/reports/migrations/__init__.py                                                 0      0   100%
+apps/reports/models.py                                                            143     13    91%
+apps/reports/serializers.py                                                        88      3    97%
+apps/reports/services.py                                                          192     25    87%
+apps/reports/urls.py                                                               10      0   100%
+apps/reports/views.py                                                             142     17    88%
+apps/users/__init__.py                                                              1      0   100%
+apps/users/admin.py                                                                27      0   100%
+apps/users/apps.py                                                                  5      0   100%
+apps/users/authentication.py                                                       12      2    83%
+apps/users/migrations/0001_initial.py                                               7      0   100%
+apps/users/migrations/0002_alter_user_groups_alter_user_is_active_and_more.py       5      0   100%
+apps/users/migrations/0003_add_contractor_to_user.py                                4      0   100%
+apps/users/migrations/__init__.py                                                   0      0   100%
+apps/users/models.py                                                               61      3    95%
+apps/users/permissions.py                                                          57     24    58%
+apps/users/serializers.py                                                          99      6    94%
+apps/users/services.py                                                             74     16    78%
+apps/users/urls.py                                                                  6      0   100%
+apps/users/views.py                                                               119     18    85%
+---------------------------------------------------------------------------------------------------
+TOTAL                                                                            9084   2450    73%
+
+=========================== short test summary info ============================
+ERROR tests/test_adminpanel.py::TestAdminPanelAccess::test_audit_logs_admin_only
+ERROR tests/test_adminpanel.py::TestAdminPanelAccess::test_audit_logs_forbidden_for_inspector
+============ 310 passed, 2 warnings, 2 errors in 187.68s (0:03:07) =============

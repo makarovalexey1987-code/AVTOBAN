@@ -1,0 +1,582 @@
+﻿
+ RUN  v2.1.9 C:/Users/makar/OneDrive/Desktop/project/AVTO_DEF/frontend-inspector
+      Coverage enabled with v8
+
+ тЬУ src/shared/lib/formatters.test.ts (15 tests) 342ms
+ тЬУ src/features/objects/hooks/useObjects.test.ts (4 tests) 746ms
+   тЬУ useObjects > fetches objects on mount 427ms
+node.exe : stderr | src/shared/ui/FilterChips.test.tsx > FilterChips > renders label when provided
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (stderr | src/sh...l when provided:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/FilterChips.test.tsx (7 tests) 977ms
+   тЬУ FilterChips > renders label when provided 516ms
+ тЬУ src/features/defects/hooks/useDefects.test.ts (4 tests) 651ms
+   тЬУ useDefects > fetches defects on mount 410ms
+stderr | src/shared/ui/FileUpload.test.tsx > FileUpload > renders drop zone text
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/FileUpload.test.tsx (5 tests) 1109ms
+   тЬУ FileUpload > renders drop zone text 382ms
+   тЬУ FileUpload > removes file when remove button clicked 512ms
+stderr | src/features/defects/components/DefectForm/DefectFormStep1.test.tsx > DefectFormStep1 > shows spinner while lo
+ading
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/defects/components/DefectForm/DefectFormStep2.test.tsx > DefectFormStep2 > renders category and c
+riticality sections
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectForm/DefectFormStep2.test.tsx (3 tests) 865ms
+   тЬУ DefectFormStep2 > renders category and criticality sections 602ms
+stderr | src/features/notifications/components/NotificationCard.test.tsx > NotificationCard > renders subject and body
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/notifications/components/NotificationCard.test.tsx (4 tests) 1259ms
+   тЬУ NotificationCard > renders subject and body 485ms
+   тЬУ NotificationCard > calls onClick when clicked 634ms
+stderr | src/features/inspections/components/InspectionCard.test.tsx > InspectionCard > renders inspection title and co
+de
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/inspections/components/InspectionCard.test.tsx (4 tests) 1315ms
+   тЬУ InspectionCard > renders inspection title and code 899ms
+stderr | src/features/objects/components/ObjectCard.test.tsx > ObjectCard > renders object name and code
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/objects/components/ObjectCard.test.tsx (6 tests) 1581ms
+   тЬУ ObjectCard > renders object name and code 487ms
+   тЬУ ObjectCard > links to object detail page 776ms
+ тЬУ src/features/defects/components/DefectForm/DefectFormStep1.test.tsx (5 tests) 1649ms
+   тЬУ DefectFormStep1 > shows spinner while loading 802ms
+stderr | src/features/defects/components/DefectForm/DefectForm.test.tsx > DefectForm > renders step 1 with object selec
+tion
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/auth/LoginForm.test.tsx > LoginForm > renders email and password fields
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/objects/components/ObjectFilters.test.tsx > ObjectFilters > renders search input
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/objects/components/ObjectFilters.test.tsx (6 tests) 1969ms
+   тЬУ ObjectFilters > renders search input 484ms
+   тЬУ ObjectFilters > calls onFiltersChange when type selected 739ms
+ тЬУ src/features/auth/LoginForm.test.tsx (6 tests) 2462ms
+   тЬУ LoginForm > renders email and password fields 516ms
+   тЬУ LoginForm > renders submit button 740ms
+   тЬУ LoginForm > shows validation errors for empty form 432ms
+   тЬУ LoginForm > displays error when login fails 329ms
+stderr | src/features/defects/components/DefectFilters.test.tsx > DefectFilters > renders search input
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectFilters.test.tsx (6 tests) 2923ms
+   тЬУ DefectFilters > renders search input 705ms
+   тЬУ DefectFilters > calls onChange when status chip clicked 900ms
+   тЬУ DefectFilters > calls onChange when criticality chip clicked 343ms
+   тЬУ DefectFilters > resets filters when reset clicked 514ms
+ тЬУ src/features/objects/hooks/useObject.test.ts (4 tests) 455ms
+ тЬУ src/shared/ui/DropdownMenu.test.tsx (4 tests) 1472ms
+   тЬУ DropdownMenu > renders trigger 798ms
+   тЬУ DropdownMenu > shows menu when trigger is clicked 349ms
+stderr | src/shared/ui/Drawer.test.tsx > Drawer > renders children when open
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Drawer.test.tsx (6 tests) 2026ms
+   тЬУ Drawer > renders children when open 611ms
+   тЬУ Drawer > calls onClose when close button clicked 1054ms
+stderr | src/shared/ui/FilterPresets.test.tsx > FilterPresets > renders presets button
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/FilterPresets.test.tsx (4 tests) 1630ms
+   тЬУ FilterPresets > renders presets button 835ms
+   тЬУ FilterPresets > allows creating preset when filters active 395ms
+stderr | src/shared/ui/Toast.test.tsx > Toast > renders title and message
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Toast.test.tsx (5 tests) 2844ms
+   тЬУ Toast > renders title and message 825ms
+   тЬУ Toast > calls onClose when close button clicked 1371ms
+   тЬУ Toast > has role alert 309ms
+stderr | src/features/objects/pages/ObjectDetailPage.test.tsx > ObjectDetailPage > renders object info
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/objects/pages/ObjectDetailPage.test.tsx (5 tests) 6291ms
+   тЬУ ObjectDetailPage > renders object info 1176ms
+   тЬУ ObjectDetailPage > shows tabs 2491ms
+   тЬУ ObjectDetailPage > opens archive modal when archive button clicked 2308ms
+ тЬУ src/features/defects/components/DefectForm/DefectForm.test.tsx (7 tests) 10233ms
+   тЬУ DefectForm > renders step 1 with object selection 610ms
+   тЬУ DefectForm > shows validation message when next disabled 938ms
+   тЬУ DefectForm > navigates to step 2 when object selected and next clicked 985ms
+   тЬУ DefectForm > shows step 2 validation when category and criticality not selected 1340ms
+   тЬУ DefectForm > navigates to step 3 when category and criticality selected 2108ms
+   тЬУ DefectForm > shows step 3 validation when title and description empty 2151ms
+   тЬУ DefectForm > submits defect via API when form completed 2088ms
+stderr | src/features/dashboard/components/widgets/AwaitingResponseWidget.test.tsx > AwaitingResponseWidget > renders t
+itle
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/widgets/AwaitingResponseWidget.test.tsx (5 tests) 1017ms
+   тЬУ AwaitingResponseWidget > renders title 486ms
+ тЬУ src/features/inspections/hooks/useInspection.test.ts (3 tests) 445ms
+   тЬУ useInspection > fetches inspection when id provided 325ms
+stderr | src/shared/ui/Skeleton.test.tsx > Skeleton > renders div with pulse animation
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Skeleton.test.tsx (6 tests) 909ms
+ тЬУ src/shared/ui/Modal.test.tsx (6 tests) 1201ms
+   тЬУ Modal > has dialog role 443ms
+stderr | src/features/reports/components/ReportFilters.test.tsx > ReportFilters > renders filter title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/reports/components/ReportFilters.test.tsx (5 tests) 1999ms
+   тЬУ ReportFilters > renders filter title 483ms
+   тЬУ ReportFilters > calls onChange when Apply clicked 914ms
+stderr | src/features/dashboard/components/widgets/OverdueDefectsWidget.test.tsx > OverdueDefectsWidget > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/widgets/OverdueDefectsWidget.test.tsx (5 tests) 936ms
+   тЬУ OverdueDefectsWidget > renders title 447ms
+stderr | src/features/dashboard/components/widgets/RecentActivityWidget.test.tsx > RecentActivityWidget > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/widgets/RecentActivityWidget.test.tsx (5 tests) 910ms
+   тЬУ RecentActivityWidget > renders title 476ms
+ тЬУ src/features/objects/hooks/useUpdateObject.test.ts (2 tests) 402ms
+stderr | src/features/reports/components/ReportBuilder.test.tsx > ReportBuilder > renders constructor title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/shared/ui/CollapsibleCard.test.tsx > CollapsibleCard > renders title and children
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/reports/components/ReportBuilder.test.tsx (4 tests) 2977ms
+   тЬУ ReportBuilder > renders constructor title 438ms
+   тЬУ ReportBuilder > navigates to filters step when ╨Ф╨░╨╗╨╡╨╡ clicked 1237ms
+   тЬУ ReportBuilder > calls mutateAsync when generate clicked 1177ms
+ тЬУ src/features/objects/hooks/useCreateObject.test.ts (2 tests) 672ms
+   тЬУ useCreateObject > creates object on mutate 529ms
+ тЬУ src/shared/ui/CollapsibleCard.test.tsx (4 tests) 1605ms
+   тЬУ CollapsibleCard > renders title and children 597ms
+   тЬУ CollapsibleCard > toggles content when chevron clicked 798ms
+stderr | src/features/dashboard/components/widgets/NotificationsFeedWidget.test.tsx > NotificationsFeedWidget > renders
+ title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/widgets/NotificationsFeedWidget.test.tsx (5 tests) 1526ms
+   тЬУ NotificationsFeedWidget > renders title 900ms
+   тЬУ NotificationsFeedWidget > navigates to /notifications when view all clicked 309ms
+stderr | src/features/defects/components/DefectCard.test.tsx > DefectCard > renders defect code and title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectCard.test.tsx (6 tests) 3136ms
+   тЬУ DefectCard > renders defect code and title 1008ms
+   тЬУ DefectCard > links to defect detail page 1436ms
+stderr | src/features/dashboard/components/widgets/OnReviewWidget.test.tsx > OnReviewWidget > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/widgets/OnReviewWidget.test.tsx (5 tests) 2301ms
+   тЬУ OnReviewWidget > renders title 1290ms
+   тЬУ OnReviewWidget > renders defect list when data provided 360ms
+   тЬУ OnReviewWidget > navigates to defect when item clicked 360ms
+stderr | src/features/objects/pages/ObjectEditPage.test.tsx > ObjectEditPage > renders edit form
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/objects/pages/ObjectEditPage.test.tsx (3 tests) 934ms
+   тЬУ ObjectEditPage > renders edit form 594ms
+stderr | src/shared/ui/Layout/Header.test.tsx > Header > renders logo and user name
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Layout/Header.test.tsx (3 tests) 1816ms
+   тЬУ Header > renders logo and user name 1081ms
+   тЬУ Header > shows profile dropdown when profile clicked 456ms
+ тЬУ src/shared/hooks/useMediaQuery.test.ts (3 tests) 301ms
+stderr | src/features/defects/components/DefectList.test.tsx > DefectList > renders title and create button
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectList.test.tsx (3 tests) 1825ms
+   тЬУ DefectList > renders title and create button 1275ms
+   тЬУ DefectList > renders DefectFilters 301ms
+ тЬУ src/shared/hooks/useDebounce.test.ts (3 tests) 390ms
+ тЬУ src/features/notifications/hooks/useUnreadCount.test.ts (2 tests) 515ms
+   тЬУ useUnreadCount > fetches unread count on mount 364ms
+ тЬУ src/features/notifications/hooks/useNotificationSettings.test.ts (2 tests) 506ms
+   тЬУ useNotificationSettings > fetches settings on mount 359ms
+stderr | src/shared/ui/Layout/MobileDrawer.test.tsx > MobileDrawer > renders nav items when open
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Layout/MobileDrawer.test.tsx (3 tests) 1693ms
+   тЬУ MobileDrawer > renders nav items when open 962ms
+   тЬУ MobileDrawer > calls onClose when close button clicked 517ms
+ тЬУ src/shared/ui/Accordion.test.tsx (5 tests) 1876ms
+   тЬУ Accordion > renders title 458ms
+   тЬУ Accordion > expands and shows content when clicked 874ms
+ тЬУ src/shared/ui/Input.test.tsx (7 tests) 1741ms
+   тЬУ Input > renders input element 449ms
+   тЬУ Input > calls onChange when value changes 772ms
+stderr | src/shared/ui/Layout/Sidebar.test.tsx > Sidebar > renders nav items
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Layout/Sidebar.test.tsx (3 tests) 2100ms
+   тЬУ Sidebar > renders nav items 1114ms
+   тЬУ Sidebar > calls onToggleCollapse when collapse button clicked 727ms
+stderr | src/shared/ui/Table.test.tsx > Table > renders table structure
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Table.test.tsx (2 tests) 498ms
+   тЬУ Table > renders table structure 432ms
+ тЬУ src/shared/ui/Button.test.tsx (6 tests) 1752ms
+   тЬУ Button > renders children 1259ms
+stderr | src/shared/ui/ViewToggle.test.tsx > ViewToggle > renders both toggle buttons
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/dashboard/components/widgets/QuickActionsWidget.test.tsx > QuickActionsWidget > renders title and
+ action buttons
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/widgets/QuickActionsWidget.test.tsx (3 tests) 832ms
+   тЬУ QuickActionsWidget > renders title and action buttons 621ms
+ тЬУ src/shared/ui/ViewToggle.test.tsx (4 tests) 1576ms
+   тЬУ ViewToggle > renders both toggle buttons 1331ms
+stderr | src/features/dashboard/components/widgets/StatusSummaryWidget.test.tsx > StatusSummaryWidget > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/dashboard/components/widgets/StatusSummaryWidget.test.tsx > StatusSummaryWidget > renders with da
+ta
+The width(0) and height(0) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+
+ тЬУ src/features/dashboard/components/widgets/StatusSummaryWidget.test.tsx (4 tests) 506ms
+stderr | src/features/dashboard/components/widgets/DefectsDynamicsWidget.test.tsx > DefectsDynamicsWidget > renders tit
+le
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/widgets/DefectsDynamicsWidget.test.tsx (5 tests) 926ms
+   тЬУ DefectsDynamicsWidget > renders title 517ms
+ тЬУ src/shared/ui/EmptyState.test.tsx (5 tests) 1041ms
+   тЬУ EmptyState > renders title 351ms
+   тЬУ EmptyState > renders action when provided 585ms
+stderr | src/shared/ui/Stepper.test.tsx > Stepper > renders all step labels
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Stepper.test.tsx (4 tests) 550ms
+stderr | src/features/dashboard/pages/DashboardPage.test.tsx > DashboardPage > renders stats section
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectStatusBadge.test.tsx (4 tests) 316ms
+ тЬУ src/features/dashboard/pages/DashboardPage.test.tsx (2 tests) 900ms
+   тЬУ DashboardPage > renders stats section 590ms
+   тЬУ DashboardPage > renders dashboard grid 307ms
+ тЬУ src/shared/ui/Tabs.test.tsx (5 tests) 812ms
+   тЬУ Tabs > renders first tab by default 484ms
+stderr | src/features/notifications/components/NotificationList.test.tsx > NotificationList > renders filters button
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/notifications/components/NotificationList.test.tsx (3 tests) 589ms
+   тЬУ NotificationList > renders filters button 520ms
+stderr | src/shared/ui/Layout/Breadcrumbs.test.tsx > Breadcrumbs > returns null when on dashboard only
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Layout/Breadcrumbs.test.tsx (4 tests) 706ms
+stderr | src/features/objects/components/ObjectList.test.tsx > ObjectList > renders table with object data
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/objects/components/ObjectList.test.tsx (3 tests) 561ms
+   тЬУ ObjectList > renders table with object data 382ms
+stderr | src/shared/ui/Spinner.test.tsx > Spinner > renders with default size
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/Spinner.test.tsx (5 tests) 1127ms
+   тЬУ Spinner > renders with default size 704ms
+ тЬУ src/shared/ui/Badge.test.tsx (5 tests) 734ms
+   тЬУ Badge > renders text 582ms
+stderr | src/features/dashboard/components/DashboardGrid.test.tsx > DashboardGrid > renders status summary widget
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/DashboardGrid.test.tsx (3 tests) 3169ms
+   тЬУ DashboardGrid > renders status summary widget 2050ms
+   тЬУ DashboardGrid > renders quick actions when visible 652ms
+   тЬУ DashboardGrid > hides widget when widgetVisibility says so 403ms
+ тЬУ src/features/inspections/components/InspectionStatusBadge.test.tsx (2 tests) 811ms
+   тЬУ InspectionStatusBadge > renders status name 651ms
+stderr | src/features/objects/pages/ObjectsPage.test.tsx > ObjectsPage > renders title and create button
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/objects/pages/ObjectsPage.test.tsx (2 tests) 1534ms
+   тЬУ ObjectsPage > renders title and create button 1260ms
+ тЬУ src/shared/ui/Card.test.tsx (3 tests) 531ms
+   тЬУ Card > renders children 409ms
+ тЬУ src/shared/hooks/usePermissions.test.ts (1 test) 230ms
+ тЬУ src/shared/lib/cn.test.ts (3 tests) 66ms
+stderr | src/features/defects/pages/DefectsPage.test.tsx > DefectsPage > renders DefectList with title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/pages/DefectsPage.test.tsx (1 test) 1059ms
+   тЬУ DefectsPage > renders DefectList with title 1033ms
+stderr | src/features/reports/pages/ReportsPage.test.tsx > ReportsPage > renders page title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/reports/pages/ReportsPage.test.tsx (3 tests) 570ms
+   тЬУ ReportsPage > renders page title 466ms
+stderr | src/features/objects/pages/ObjectCreatePage.test.tsx > ObjectCreatePage > renders create form
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/shared/ui/Layout/Layout.test.tsx > Layout > renders header and main content area
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/objects/pages/ObjectCreatePage.test.tsx (1 test) 484ms
+   тЬУ ObjectCreatePage > renders create form 481ms
+ тЬУ src/shared/ui/Layout/Layout.test.tsx (1 test) 1076ms
+   тЬУ Layout > renders header and main content area 1066ms
+stderr | src/features/inspections/pages/InspectionsPage.test.tsx > InspectionsPage > renders InspectionList
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/inspections/pages/InspectionsPage.test.tsx (1 test) 2474ms
+   тЬУ InspectionsPage > renders InspectionList 2425ms

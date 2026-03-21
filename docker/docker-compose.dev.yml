@@ -1,0 +1,62 @@
+# Репозиторий в OneDrive: bind ../backend:/app может дать Errno 12 при старте.
+# В dev здесь используем код из образа, а не bind-mount backend.
+services:
+  backend:
+    build:
+      target: development
+    # Создаёт media/defects/... и chmod до Django (см. docker-entrypoint-dev.sh).
+    # После смены кода backend нужен docker compose build backend.
+    entrypoint: ["/usr/local/bin/docker-entrypoint-dev.sh"]
+    command: ["python", "manage.py", "runserver", "0.0.0.0:8000"]
+    environment:
+      - DJANGO_ENV=dev
+      - DEBUG=True
+      - DJANGO_SERVE_MEDIA=True
+      # Иначе наследуется USE_S3=True из основного compose — загрузка в MinIO; без рабочего MinIO → 500.
+      - USE_S3=False
+      # Медиа держим вне /app, чтобы не упираться в OneDrive/bind-ограничения.
+      - DJANGO_MEDIA_ROOT=/data/media
+    volumes:
+      - backend_media_dev:/data/media
+
+  celery-worker:
+    build:
+      target: development
+    command: celery -A config worker -l DEBUG
+    environment:
+      - DJANGO_ENV=dev
+      - USE_S3=False
+      - DJANGO_MEDIA_ROOT=/data/media
+    volumes:
+      - backend_media_dev:/data/media
+
+  celery-beat:
+    build:
+      target: development
+    environment:
+      - DJANGO_ENV=dev
+
+  # Frontend в dev режиме запускается на хосте, не в Docker
+  # Для запуска frontend в Docker используйте base compose файл
+
+  postgres:
+    ports:
+      - "5432:5432"
+
+  redis:
+    ports:
+      - "6379:6379"
+
+  rabbitmq:
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  minio:
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+
+volumes:
+  backend_media_dev:
+    name: avto_def_backend_media_dev

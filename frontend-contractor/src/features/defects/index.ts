@@ -1,0 +1,12 @@
+export { DefectsPage } from './pages/DefectsPage';
+export { DefectDetailPage } from './pages/DefectDetailPage';
+export { DefectList } from './components/DefectList';
+export { DefectCard } from './components/DefectCard';
+export { DefectActionPanel } from './components/DefectActionPanel';
+export { AcceptWorkButton } from './components/AcceptWorkButton';
+export { InitiateDisputeModal } from './components/InitiateDisputeModal';
+export { SubmitResolutionForm } from './components/SubmitResolutionForm';
+export { DefectDeadlineIndicator } from './components/DefectDeadlineIndicator';
+export { useMyDefects } from './hooks/useMyDefects';
+export { useDefect } from './hooks/useDefect';
+export { useDefectActions } from './hooks/useDefectActions';

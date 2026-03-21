@@ -1,0 +1,60 @@
+services:
+  backend:
+    build:
+      target: production
+    command: gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 4 --threads 2 --worker-class gthread --timeout 120
+    environment:
+      - DEBUG=False
+    volumes: []
+    restart: always
+
+  celery-worker:
+    build:
+      target: production
+    command: celery -A config worker -l WARNING --concurrency 4
+    volumes: []
+    restart: always
+
+  celery-beat:
+    build:
+      target: production
+    volumes: []
+    restart: always
+
+  frontend-inspector:
+    build:
+      target: production
+    volumes: []
+    restart: always
+
+  frontend-contractor:
+    build:
+      target: production
+    volumes: []
+    restart: always
+
+  postgres:
+    ports: []
+    restart: always
+
+  redis:
+    ports: []
+    restart: always
+
+  rabbitmq:
+    ports:
+      - "15672:15672"
+    restart: always
+
+  minio:
+    ports: []
+    restart: always
+
+  nginx:
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/ssl:/etc/nginx/ssl:ro
+      - static_volume:/app/staticfiles:ro
+    restart: always

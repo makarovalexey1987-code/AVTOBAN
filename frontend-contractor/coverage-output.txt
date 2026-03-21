@@ -1,0 +1,380 @@
+﻿
+> frontend-contractor@0.1.0 test:coverage
+> vitest run --coverage
+
+
+ RUN  v2.1.9 C:/Users/makar/OneDrive/Desktop/project/AVTO_DEF/frontend-contractor
+      Coverage enabled with v8
+
+ тЬУ src/shared/ui/DropdownMenu.test.tsx (6 tests) 840ms
+   тЬУ DropdownMenu > opens menu on trigger click 415ms
+ тЬУ src/shared/ui/FileUpload.test.tsx (5 tests) 928ms
+   тЬУ FileUpload > removes file when remove button clicked 418ms
+ тЬУ src/shared/ui/Accordion.test.tsx (6 tests) 876ms
+   тЬУ Accordion > renders title 323ms
+   тЬУ Accordion > toggles content on click 321ms
+ тЬУ src/shared/ui/Drawer.test.tsx (6 tests) 757ms
+   тЬУ Drawer > renders dialog in DOM when closed but visually hidden 419ms
+ тЬУ src/shared/ui/Modal.test.tsx (7 tests) 670ms
+   тЬУ Modal > renders content when open 341ms
+node.exe : stderr | src/features/dashboard/pages/DashboardPage.test.tsx > DashboardPage > renders title
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (stderr | src/fe...> renders title:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/pages/DashboardPage.test.tsx (3 tests) 636ms
+   тЬУ DashboardPage > renders title 521ms
+stderr | src/shared/ui/PageLayout.test.tsx > PageLayout > renders title when provided
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectActionPanel.test.tsx (4 tests) 390ms
+   тЬУ DefectActionPanel > renders accept and dispute buttons for assigned status 337ms
+stderr | src/features/dashboard/components/InspectionInvitesWidget.test.tsx > InspectionInvitesWidget > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/shared/ui/PageLayout.test.tsx (5 tests) 536ms
+ тЬУ src/features/dashboard/components/InspectionInvitesWidget.test.tsx (4 tests) 448ms
+stderr | src/features/inspections/components/InspectionInviteCard.test.tsx > InspectionInviteCard > renders object name
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/inspections/components/InspectionInviteCard.test.tsx (4 tests) 336ms
+stderr | src/features/defects/components/DefectCard.test.tsx > DefectCard > renders defect title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectCard.test.tsx (6 tests) 587ms
+stderr | src/features/auth/LoginForm.test.tsx > LoginForm > renders email and password fields
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/auth/LoginForm.test.tsx (3 tests) 918ms
+   тЬУ LoginForm > renders submit button 386ms
+stderr | src/features/defects/pages/DefectDetailPage.test.tsx > DefectDetailPage > renders defect title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/pages/DefectDetailPage.test.tsx (3 tests) 495ms
+   тЬУ DefectDetailPage > renders defect title 350ms
+stderr | src/features/defects/pages/DefectsPage.test.tsx > DefectsPage > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/dashboard/components/DashboardTabs.test.tsx > DashboardTabs > renders tab labels
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/pages/DefectsPage.test.tsx (3 tests) 797ms
+   тЬУ DefectsPage > renders status filters 449ms
+ тЬУ src/features/dashboard/components/DashboardTabs.test.tsx (6 tests) 1363ms
+   тЬУ DashboardTabs > renders tab labels 535ms
+stderr | src/features/dashboard/components/AwaitingActionWidget.test.tsx > AwaitingActionWidget > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/inspections/pages/InspectionsPage.test.tsx > InspectionsPage > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/inspections/pages/InspectionsPage.test.tsx (3 tests) 473ms
+   тЬУ InspectionsPage > renders title 383ms
+ тЬУ src/features/dashboard/components/AwaitingActionWidget.test.tsx (5 tests) 417ms
+ тЬУ src/shared/ui/Tabs.test.tsx (4 tests) 827ms
+   тЬУ Tabs > renders first tab by default 302ms
+stderr | src/features/dashboard/components/InProgressWidget.test.tsx > InProgressWidget > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/dashboard/components/InProgressWidget.test.tsx (5 tests) 414ms
+   тЬУ InProgressWidget > renders title 314ms
+stderr | src/pages/ProfilePage.test.tsx > ProfilePage > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/pages/ProfilePage.test.tsx (4 tests) 533ms
+   тЬУ ProfilePage > renders title 382ms
+ тЬУ src/shared/lib/formatters.test.ts (6 tests) 130ms
+ тЬУ src/features/dashboard/components/MyTasksWidget.test.tsx (4 tests) 401ms
+ тЬУ src/shared/ui/SwipeableCard.test.tsx (3 tests) 387ms
+   тЬУ SwipeableCard > renders children 303ms
+ тЬУ src/features/defects/components/InitiateDisputeModal.test.tsx (4 tests) 482ms
+stderr | src/features/defects/components/DefectList.test.tsx > DefectList > shows loading state
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/DefectList.test.tsx (4 tests) 541ms
+   тЬУ DefectList > shows loading state 332ms
+stderr | src/features/disputes/pages/DisputesPage.test.tsx > DisputesPage > renders title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/disputes/pages/DisputesPage.test.tsx (2 tests) 565ms
+   тЬУ DisputesPage > renders title 482ms
+stderr | src/features/inspections/pages/InspectionDetailPage.test.tsx > InspectionDetailPage > renders inspection objec
+t name
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/inspections/pages/InspectionDetailPage.test.tsx (1 test) 759ms
+   тЬУ InspectionDetailPage > renders inspection object name 755ms
+stderr | src/features/disputes/pages/DisputeDetailPage.test.tsx > DisputeDetailPage > renders dispute defect title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+stderr | src/features/disputes/components/DisputeCard.test.tsx > DisputeCard > renders dispute defect title
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/defects/components/SubmitResolutionForm.test.tsx (3 tests) 807ms
+   тЬУ SubmitResolutionForm > renders when open 677ms
+ тЬУ src/features/disputes/pages/DisputeDetailPage.test.tsx (1 test) 843ms
+   тЬУ DisputeDetailPage > renders dispute defect title 840ms
+ тЬУ src/features/disputes/components/DisputeCard.test.tsx (4 tests) 811ms
+   тЬУ DisputeCard > renders dispute defect title 449ms
+ тЬУ src/shared/hooks/useDebounce.test.ts (2 tests) 112ms
+ тЬУ src/features/dashboard/components/NotificationsWidget.test.tsx (4 tests) 456ms
+stderr | src/features/disputes/components/DisputeList.test.tsx > DisputeList > shows loading state
+тЪая╕П React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v
+7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/
+v6/upgrading/future#v7_starttransition.
+тЪая╕П React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use t
+he `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/f
+uture#v7_relativesplatpath.
+
+ тЬУ src/features/disputes/components/DisputeList.test.tsx (3 tests) 544ms
+ тЬУ src/shared/ui/Stepper.test.tsx (3 tests) 853ms
+   тЬУ Stepper > marks current step 439ms
+ тЬУ src/features/inspections/components/ParticipationDeadline.test.tsx (2 tests) 272ms
+ тЬУ src/shared/hooks/useMediaQuery.test.ts (2 tests) 129ms
+ тЬУ src/shared/hooks/useTheme.test.ts (1 test) 94ms
+ тЬУ src/features/defects/components/AcceptWorkButton.test.tsx (3 tests) 276ms
+ тЬУ src/features/inspections/components/ConfirmParticipationButton.test.tsx (3 tests) 194ms
+ тЬУ src/features/disputes/components/DisputeCommentForm.test.tsx (2 tests) 570ms
+   тЬУ DisputeCommentForm > renders textarea and submit button 456ms
+
+ Test Files  40 passed (40)
+      Tests  149 passed (149)
+   Start at  15:49:05
+   Duration  40.76s (transform 20.80s, setup 54.94s, collect 76.83s, tests 22.47s, environment 195.99s, prepare 31.10s)
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |      64 |     66.3 |   39.21 |      64 |                   
+ src               |       0 |       50 |      50 |       0 |                   
+  App.tsx          |       0 |        0 |       0 |       0 | 1-10              
+  vite-env.d.ts    |       0 |        0 |       0 |       0 |                   
+ src/app/providers |   13.69 |      100 |       0 |   13.69 |                   
+  AuthProvider.tsx |   18.18 |      100 |       0 |   18.18 | 21-36,39-44       
+  ...yProvider.tsx |      10 |      100 |       0 |      10 | 9-27              
+  ...eProvider.tsx |   15.38 |      100 |       0 |   15.38 | 9-22              
+  index.tsx        |   11.11 |      100 |       0 |   11.11 | 13-16,19-31       
+ src/app/router    |       0 |        0 |       0 |       0 |                   
+  ...ctedRoute.tsx |       0 |        0 |       0 |       0 | 1-18              
+  index.tsx        |       0 |        0 |       0 |       0 | 1-7               
+  routes.tsx       |       0 |        0 |       0 |       0 | 1-156             
+ src/app/store     |   54.28 |    66.66 |   23.07 |   54.28 |                   
+  authStore.ts     |   60.71 |      100 |      20 |   60.71 | 22-25,30-33,38-40 
+  index.ts         |       0 |        0 |       0 |       0 | 1                 
+  uiStore.ts       |   51.21 |       75 |   28.57 |   51.21 | ...53,58-59,62-63 
+ src/features/auth |   85.55 |    18.18 |      40 |   85.55 |                   
+  LoginForm.tsx    |    93.5 |    22.22 |   66.66 |    93.5 | 37-38,54-56       
+  api.ts           |       0 |        0 |       0 |       0 | 1-11              
+  index.ts         |       0 |        0 |       0 |       0 | 1                 
+  types.ts         |     100 |      100 |     100 |     100 |                   
+ ...ures/dashboard |    2.29 |      100 |      10 |    2.29 |                   
+  api.ts           |    1.16 |      100 |       0 |    1.16 | 81-175            
+  index.ts         |     100 |      100 |     100 |     100 |                   
+  types.ts         |       0 |        0 |       0 |       0 |                   
+ ...ard/components |   93.77 |    80.72 |      80 |   93.77 |                   
+  ...ionWidget.tsx |     100 |       70 |     100 |     100 | 52-57             
+  ...boardGrid.tsx |   28.57 |      100 |       0 |   28.57 | 10-15             
+  ...boardTabs.tsx |   85.93 |       84 |     100 |   85.93 | 73-74,79-96,118   
+  ...essWidget.tsx |     100 |       70 |     100 |     100 | 52-57             
+  ...tesWidget.tsx |     100 |    76.92 |     100 |     100 | 51-59             
+  ...sksWidget.tsx |     100 |      100 |     100 |     100 |                   
+  ...onsWidget.tsx |   96.36 |    77.77 |     100 |   96.36 | 39,48             
+  index.ts         |       0 |        0 |       0 |       0 | 1                 
+ ...ashboard/hooks |   13.33 |      100 |       0 |   13.33 |                   
+  ...hboardData.ts |   11.76 |      100 |       0 |   11.76 | 6-23              
+  useTasksCount.ts |   15.38 |      100 |       0 |   15.38 | 15-27             
+ ...ashboard/pages |   97.22 |       50 |     100 |   97.22 |                   
+  ...boardPage.tsx |   97.22 |       50 |     100 |   97.22 | 13                
+ ...atures/defects |      32 |        0 |       0 |      32 |                   
+  api.ts           |       0 |        0 |       0 |       0 | 1-23              
+  index.ts         |       0 |        0 |       0 |       0 | 1                 
+  types.ts         |     100 |      100 |     100 |     100 |                   
+ ...cts/components |   97.05 |    64.44 |   71.42 |   97.05 |                   
+  ...orkButton.tsx |     100 |      100 |     100 |     100 |                   
+  ...tionPanel.tsx |     100 |      100 |     100 |     100 |                   
+  DefectCard.tsx   |   97.32 |    46.66 |     100 |   97.32 | 96-98             
+  ...Indicator.tsx |     100 |    16.66 |     100 |     100 | 13-20             
+  DefectList.tsx   |     100 |      100 |   33.33 |     100 |                   
+  ...puteModal.tsx |   94.33 |       75 |   66.66 |   94.33 | 34-36             
+  ...utionForm.tsx |   94.59 |       50 |   66.66 |   94.59 | 36-39             
+ .../defects/hooks |       0 |        0 |       0 |       0 |                   
+  useDefect.ts     |       0 |        0 |       0 |       0 | 1-24              
+  ...ectActions.ts |       0 |        0 |       0 |       0 | 1-56              
+  useMyDefects.ts  |       0 |        0 |       0 |       0 | 1-10              
+ .../defects/pages |   44.79 |    26.31 |    9.52 |   44.79 |                   
+  ...etailPage.tsx |   47.39 |     7.69 |    8.33 |   47.39 | ...97-203,218-268 
+  DefectsPage.tsx  |   39.62 |    66.66 |   11.11 |   39.62 | ...4,70-87,93-134 
+ ...tures/disputes |   18.18 |        0 |       0 |   18.18 |                   
+  api.ts           |       0 |        0 |       0 |       0 | 1-32              
+  index.ts         |       0 |        0 |       0 |       0 | 1                 
+  types.ts         |     100 |      100 |     100 |     100 |                   
+ ...tes/components |      80 |    83.33 |      80 |      80 |                   
+  DisputeCard.tsx  |     100 |      100 |     100 |     100 |                   
+  ...mmentForm.tsx |   91.42 |       50 |      50 |   91.42 | 26-28             
+  ...onHistory.tsx |   42.55 |       50 |     100 |   42.55 | 33-62             
+  DisputeList.tsx  |     100 |      100 |     100 |     100 |                   
+ ...disputes/hooks |       0 |        0 |       0 |       0 |                   
+  useMyDisputes.ts |       0 |        0 |       0 |       0 | 1-85              
+ ...disputes/pages |   66.95 |    33.33 |   66.66 |   66.95 |                   
+  ...etailPage.tsx |   64.48 |       20 |      50 |   64.48 | ...7,40-47,94-118 
+  DisputesPage.tsx |     100 |      100 |     100 |     100 |                   
+ ...es/inspections |       0 |        0 |       0 |       0 |                   
+  api.ts           |       0 |        0 |       0 |       0 | 1-22              
+  index.ts         |       0 |        0 |       0 |       0 | 1                 
+  types.ts         |       0 |        0 |       0 |       0 | 1-5               
+ ...ons/components |     100 |       75 |     100 |     100 |                   
+  ...ionButton.tsx |     100 |      100 |     100 |     100 |                   
+  ...nviteCard.tsx |     100 |      100 |     100 |     100 |                   
+  ...nDeadline.tsx |     100 |    66.66 |     100 |     100 | 13,20             
+ ...pections/hooks |       0 |        0 |       0 |       0 |                   
+  ...ionInvites.ts |       0 |        0 |       0 |       0 | 1-45              
+ ...pections/pages |   70.19 |    33.33 |   66.66 |   70.19 |                   
+  ...etailPage.tsx |   73.75 |       20 |      50 |   73.75 | ...40,56-58,71-74 
+  ...tionsPage.tsx |   58.33 |       50 |     100 |   58.33 | 12-16,18-22       
+ src/pages         |   64.63 |    33.33 |   33.33 |   64.63 |                   
+  LoginPage.tsx    |       0 |        0 |       0 |       0 | 1-20              
+  NotFoundPage.tsx |       0 |        0 |       0 |       0 | 1-20              
+  ProfilePage.tsx  |     100 |      100 |     100 |     100 |                   
+ src/shared/api    |   39.17 |      100 |      10 |   39.17 |                   
+  client.ts        |      25 |      100 |   15.78 |      25 | ...68-184,187-209 
+  endpoints.ts     |     100 |      100 |       0 |     100 |                   
+  index.ts         |     100 |      100 |     100 |     100 |                   
+  types.ts         |       0 |        0 |       0 |       0 |                   
+ src/shared/hooks  |   32.59 |    84.61 |   45.45 |   32.59 |                   
+  index.ts         |       0 |        0 |       0 |       0 | 1                 
+  useAuth.ts       |    3.22 |      100 |       0 |    3.22 | 8-73              
+  useDebounce.ts   |     100 |      100 |     100 |     100 |                   
+  useMediaQuery.ts |   80.76 |    83.33 |      40 |   80.76 | 8,29-30,33-34     
+  ...lToRefresh.ts |    2.73 |      100 |       0 |    2.73 | 20-100            
+  useSwipe.ts      |   45.67 |      100 |     100 |   45.67 | ...82-101,105-106 
+  useTheme.ts      |   92.85 |      100 |     100 |   92.85 | 8                 
+ src/shared/lib    |   72.11 |       60 |   88.88 |   72.11 |                   
+  cn.ts            |     100 |      100 |     100 |     100 |                   
+  formatters.ts    |    92.2 |    60.71 |     100 |    92.2 | 69-74             
+  utils.ts         |       0 |        0 |       0 |       0 | 1-27              
+ src/shared/types  |       0 |    83.33 |   83.33 |       0 |                   
+  api.ts           |       0 |        0 |       0 |       0 |                   
+  defect.ts        |       0 |        0 |       0 |       0 |                   
+  dispute.ts       |       0 |        0 |       0 |       0 |                   
+  index.ts         |       0 |        0 |       0 |       0 | 1-5               
+  inspection.ts    |       0 |        0 |       0 |       0 |                   
+  user.ts          |       0 |        0 |       0 |       0 |                   
+ src/shared/ui     |   80.65 |    72.87 |   59.37 |   80.65 |                   
+  Accordion.tsx    |     100 |      100 |     100 |     100 |                   
+  Badge.tsx        |     100 |      100 |     100 |     100 |                   
+  ...avigation.tsx |   16.66 |      100 |       0 |   16.66 | 22-74             
+  Button.tsx       |     100 |    85.71 |     100 |     100 | 80                
+  Card.tsx         |   97.87 |       80 |     100 |   97.87 | 71                
+  Chips.tsx        |   34.14 |      100 |       0 |   34.14 | 47-106            
+  Drawer.tsx       |     100 |     92.3 |     100 |     100 | 84                
+  DropdownMenu.tsx |   87.25 |    86.36 |      80 |   87.25 | 58-61,126-135     
+  EmptyState.tsx   |     100 |       50 |     100 |     100 | 44                
+  FileUpload.tsx   |    85.4 |    66.66 |     100 |    85.4 | ...3-64,69-81,120 
+  Input.tsx        |   94.11 |    33.33 |     100 |   94.11 | 33,41             
+  Modal.tsx        |     100 |      100 |     100 |     100 |                   
+  PageLayout.tsx   |   94.44 |    38.46 |      25 |   94.44 | 95-98             
+  ...Indicator.tsx |    5.55 |      100 |       0 |    5.55 | 11-51             
+  Skeleton.tsx     |     100 |      100 |     100 |     100 |                   
+  Spinner.tsx      |   30.76 |      100 |       0 |   30.76 | 15-26,33-41       
+  Stepper.tsx      |     100 |      100 |     100 |     100 |                   
+  ...eableCard.tsx |   88.88 |    18.51 |   33.33 |   88.88 | 16-21,37-38,42-43 
+  Tabs.tsx         |   88.29 |      100 |     100 |   88.29 | 32,36,40-51       
+  Textarea.tsx     |   94.28 |    33.33 |     100 |   94.28 | 34,42             
+  Toast.tsx        |   36.48 |      100 |       0 |   36.48 | 43-91,105-112     
+  index.ts         |     100 |      100 |     100 |     100 |                   
+-------------------|---------|----------|---------|---------|-------------------

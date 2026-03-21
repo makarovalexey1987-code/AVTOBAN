@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Акт устранения дефекта {{ act.defect_code }}</title>
+</head>
+<body>
+    <div class="header">
+        <h1>АКТ УСТРАНЕНИЯ ДЕФЕКТА</h1>
+        <p class="act-number">{{ act.defect_code }}</p>
+        <p class="act-date">от {% now "d.m.Y" %}</p>
+    </div>
+
+    <div class="section">
+        <p class="section-title">1. Информация об объекте</p>
+        <table>
+            <tr>
+                <th width="30%">Наименование объекта</th>
+                <td>{{ act.object_name }}</td>
+            </tr>
+            <tr>
+                <th>Адрес</th>
+                <td>{{ act.object_address }}</td>
+            </tr>
+            {% if act.location %}
+            <tr>
+                <th>Местоположение дефекта</th>
+                <td>{{ act.location }}</td>
+            </tr>
+            {% endif %}
+            {% if act.road_name %}
+            <tr>
+                <th>Дорожная привязка</th>
+                <td>
+                    {{ act.road_name }}
+                    {% if act.road_km != '' %}, км {{ act.road_km }}{% endif %}
+                    {% if act.road_picket != '' %}, пикет {{ act.road_picket }}{% endif %}
+                    {% if act.road_direction %}, направление {{ act.road_direction }}{% endif %}
+                </td>
+            </tr>
+            {% endif %}
+        </table>
+    </div>
+
+    <div class="section">
+        <p class="section-title">2. Информация о дефекте</p>
+        <table>
+            <tr>
+                <th width="30%">Код дефекта</th>
+                <td>{{ act.defect_code }}</td>
+            </tr>
+            <tr>
+                <th>Наименование</th>
+                <td>{{ act.defect_title }}</td>
+            </tr>
+            <tr>
+                <th>Категория</th>
+                <td>{{ act.category_name }}</td>
+            </tr>
+            <tr>
+                <th>Критичность</th>
+                <td>{{ act.criticality_name }}</td>
+            </tr>
+            <tr>
+                <th>Дата обнаружения</th>
+                <td>{{ act.detected_at|date:"d.m.Y" }}</td>
+            </tr>
+            <tr>
+                <th>Плановый срок устранения</th>
+                <td>{{ act.resolution_deadline|date:"d.m.Y"|default:"-" }}</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <p class="section-title">3. Описание дефекта</p>
+        <p>{{ act.defect_description }}</p>
+    </div>
+
+    <div class="section">
+        <p class="section-title">4. Информация об устранении</p>
+        <table>
+            <tr>
+                <th width="30%">Подрядчик</th>
+                <td>{{ act.contractor_name|default:"-" }}</td>
+            </tr>
+            <tr>
+                <th>Дата устранения</th>
+                <td>{% now "d.m.Y" %}</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <p class="section-title">5. Заключение</p>
+        <p>Настоящим актом подтверждается, что дефект <strong>{{ act.defect_code }}</strong> 
+        на объекте <strong>{{ act.object_name }}</strong> устранен в полном объеме.</p>
+        <p>Качество выполненных работ соответствует требованиям.</p>
+        {% if act.is_warranty_case and act.warranty_basis %}
+        <p><strong>Основание гарантии:</strong> {{ act.warranty_basis }}</p>
+        {% endif %}
+    </div>
+
+    <div class="signatures">
+        <p class="section-title">Подписи сторон:</p>
+        
+        <div class="signature-row">
+            <div class="signature-block">
+                <p class="signature-title">Представитель заказчика:</p>
+                <div class="signature-line"></div>
+                <p class="signature-hint">(подпись, ФИО, должность)</p>
+            </div>
+            <div class="signature-block">
+                <p class="signature-title">Представитель подрядчика:</p>
+                <div class="signature-line"></div>
+                <p class="signature-hint">(подпись, ФИО, должность)</p>
+            </div>
+        </div>
+
+        <div class="signature-row">
+            <div class="signature-block">
+                <p class="signature-title">Инспектор:</p>
+                <div class="signature-line"></div>
+                <p class="signature-hint">(подпись, ФИО)</p>
+            </div>
+            <div class="signature-block">
+                <p class="signature-title">Контролер качества:</p>
+                <div class="signature-line"></div>
+                <p class="signature-hint">(подпись, ФИО)</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Дата формирования документа: {% now "d.m.Y H:i" %}</p>
+    </div>
+</body>
+</html>

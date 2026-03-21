@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+</head>
+<body>
+    <div class="header">
+        <h1>{{ title }}</h1>
+        <p class="subtitle">Дата формирования: {% now "d.m.Y H:i" %}</p>
+    </div>
+
+    <div class="meta-info">
+        {% if config.filters %}
+        <p><strong>Параметры отчета:</strong></p>
+        <ul>
+            {% for key, value in config.filters.items %}
+            <li>{{ key }}: {{ value }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                {% for column in columns %}
+                <th>{{ column.label }}</th>
+                {% endfor %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                {% for column in columns %}
+                <td>
+                    {% with field=column.field %}
+                    {% if column.type == 'date' and row|get_item:field %}
+                        {{ row|get_item:field|date:"d.m.Y" }}
+                    {% elif column.type == 'datetime' and row|get_item:field %}
+                        {{ row|get_item:field|date:"d.m.Y H:i" }}
+                    {% else %}
+                        {{ row|get_item:field|default:"" }}
+                    {% endif %}
+                    {% endwith %}
+                </td>
+                {% endfor %}
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="{{ columns|length }}">Нет данных</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="footer">
+        <p>Всего записей: {{ data|length }}</p>
+    </div>
+</body>
+</html>
